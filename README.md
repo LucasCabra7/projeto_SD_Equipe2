@@ -66,6 +66,13 @@ pip install -r requirements.txt
 python -m app.main               # http://localhost:5050 (documentação em /docs)
 ```
 
+ou:
+
+```bash
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+````
+
 Interface, em outro terminal, dentro de `frontend/agenda`:
 
 ```bash
